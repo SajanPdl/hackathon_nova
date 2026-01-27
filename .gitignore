@@ -13,8 +13,6 @@ dist/
 
 # Misc
 .DS_Store
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -26,7 +24,6 @@ yarn-error.log*
 
 # Editor directories and files
 .idea
-.vscode
 *.suo
 *.ntvs*
 *.njsproj
@@ -44,3 +41,4 @@ Thumbs.db
 
 # Optional: Supabase Config (Uncomment if you want to keep your keys private)
 assets/js/supabase-config.js
+config.bat
